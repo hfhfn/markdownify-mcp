@@ -2,6 +2,7 @@ node_modules
 dist
 .venv
 .claude
+.idea
 TODO
 *.pdf
 !src/sample-data/test.pdf
